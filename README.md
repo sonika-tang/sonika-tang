@@ -23,7 +23,3 @@ Click a card to open the project.
 ### `$ cat stack.json`
 
 <img src="./assets/stack.svg" width="100%" alt="Tech stack. languages: Python, TypeScript, JavaScript, Dart. web: React, Next.js, NestJS, Express, Prisma, Material UI, Tailwind, FastAPI. mobile: Flutter, Firebase. ml and data: scikit-learn, Pandas, NumPy, Jupyter, Streamlit, Qiskit. database: MySQL, PostgreSQL, SQLite, Supabase. devops: Docker, Nginx, GitHub Actions, Vercel. tools: Git, Figma, Postman, Swagger, Jest, Vitest.">
-
-### `$ cat stats.log`
-
-<img src="./assets/stats.svg" width="100%" alt="GitHub stats, updated daily: contributions, active days, best streak, public repositories and main languages.">
