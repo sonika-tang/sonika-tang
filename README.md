@@ -17,7 +17,7 @@ Click a card to open the project.
   <a href="https://github.com/sonika-tang/khmer-news-category-classification"><img src="./assets/card-classify.svg" width="49%" alt="Khmer news topic classifier: 90.4% accuracy"></a>
   <a href="https://github.com/sonika-tang/ATSP-classical-quantum-route-optimization"><img src="./assets/card-quantum.svg" width="49%" alt="Quantum search for the best trip: 24 routes"></a>
   <a href="https://github.com/sonika-tang/Bus-Booking-Management-System-Microservices"><img src="./assets/card-bus.svg" width="49%" alt="Bus booking with KHQR payments: 4 services"></a>
-  <a href="https://github.com/sonika-tang/Domra-Tech"><img src="./assets/card-domra.svg" width="49%" alt="Technical dictionary app: 3 languages"></a>
+  <a href="https://github.com/veysean/Domra-Tech"><img src="./assets/card-domra.svg" width="49%" alt="Technical dictionary app: 3 languages"></a>
 </p>
 
 ### `$ cat stack.json`
